@@ -1,0 +1,13 @@
+#!/bin/bash
+
+BRANCHE=$(git branch --show-current)
+
+if [ "$BRANCHE" = "main" ]; then
+  echo ""
+  echo "ERREUR : Tu essais de push sur main !"
+  echo "main n'est accessible que par merge"
+  echo ""
+  exit 1
+fi
+ 
+exit 0
